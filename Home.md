@@ -1,4 +1,11 @@
 # Members and roles
-1. me
-1. myself
-1. I
+| Name | Role |
+|---|---|
+| me | Product Owner |
+| myself | Scrum Master |
+| I | Team Member |
+
+# TODO
+[] Add Wiki with members and roles
+[] Develop first cut at how many sprints you will have
+[] Create issues for each member to start developing client quesitons
